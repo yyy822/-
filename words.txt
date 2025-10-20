@@ -1,0 +1,5 @@
+which defines a new function that has been given the name square. 
+This user-defined function is not built into the interpreter. 
+It represents the compound operation of multiplying something by itself. 
+The x in this definition is called a formal parameter, which provides a name for the thing to be multiplied. 
+The definition creates this user-defined function and associates it with the name square.
